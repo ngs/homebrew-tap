@@ -5,21 +5,21 @@
 class SlackBridgeMcpServer < Formula
   desc "MCP server bridging a Claude CLI session to a private Slack channel"
   homepage "https://github.com/ngs/slack-bridge-mcp-server"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/ngs/slack-bridge-mcp-server/releases/download/v0.5.0/slack-bridge-mcp-server_Darwin_x86_64.tar.gz"
-      sha256 "615b720b5ce7c9a5a4f6dd92cc61b987252023f5487c554828e18afeb5ea26ac"
+      url "https://github.com/ngs/slack-bridge-mcp-server/releases/download/v0.6.0/slack-bridge-mcp-server_Darwin_x86_64.tar.gz"
+      sha256 "30e640d4f65192b932f1db9cccbc1ee2f189c204f493ae94ace5e2be0cac7258"
 
       def install
         bin.install "slack-bridge-mcp-server"
       end
     end
     on_arm do
-      url "https://github.com/ngs/slack-bridge-mcp-server/releases/download/v0.5.0/slack-bridge-mcp-server_Darwin_arm64.tar.gz"
-      sha256 "7b7870582e15a03124d8aebbf8e7004f9bfca7fe8060b555148c18900a17472e"
+      url "https://github.com/ngs/slack-bridge-mcp-server/releases/download/v0.6.0/slack-bridge-mcp-server_Darwin_arm64.tar.gz"
+      sha256 "64bceaf1fc3c92bbe0ed126783a745113e51aea74171f9cb57d581fdba58b6c2"
 
       def install
         bin.install "slack-bridge-mcp-server"
@@ -30,8 +30,8 @@ class SlackBridgeMcpServer < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ngs/slack-bridge-mcp-server/releases/download/v0.5.0/slack-bridge-mcp-server_Linux_x86_64.tar.gz"
-        sha256 "318aafda537c3b87db7c86e59401a9045b254159a0a72ab3bdf6ca7cef62046a"
+        url "https://github.com/ngs/slack-bridge-mcp-server/releases/download/v0.6.0/slack-bridge-mcp-server_Linux_x86_64.tar.gz"
+        sha256 "cb32d78ae480217f4a71ee47393fd5668899096f113d80037e2c623ba86d2254"
 
         def install
           bin.install "slack-bridge-mcp-server"
@@ -40,8 +40,8 @@ class SlackBridgeMcpServer < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/ngs/slack-bridge-mcp-server/releases/download/v0.5.0/slack-bridge-mcp-server_Linux_arm64.tar.gz"
-        sha256 "144841fa075c8d80002ba88a38a1c6a2ebfee8d27893ff12decaeef3ceeebfdb"
+        url "https://github.com/ngs/slack-bridge-mcp-server/releases/download/v0.6.0/slack-bridge-mcp-server_Linux_arm64.tar.gz"
+        sha256 "447664a62e971aa82d3b16c8bceb008f9fc4e3a15284f2e8cc5461280517bf00"
 
         def install
           bin.install "slack-bridge-mcp-server"
